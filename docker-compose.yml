@@ -1,0 +1,18 @@
+services:
+  web:
+    container_name: k-node
+    build: .
+    command: npm run dev
+    volumes:
+      - .:/usr/src/app
+      - /usr/src/app/node_modules
+    ports:
+      - "3002:3000"
+    # environment:
+    networks:
+      - k-shared-network
+volumes:
+  postgres_data:
+networks:
+  k-shared-network:
+    external: true # Use the manually created network

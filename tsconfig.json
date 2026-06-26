@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ES2022", /* Set the JavaScript language version for emitted JavaScript and include compatible library declarations. */
+    "module": "CommonJS", /* Specify what module code is generated. 'CommonJS' is standard for Node.js environments. */
+    "rootDir": "./src", /* Specify the root folder within your source files. This helps maintain directory structure in the output. */
+    "outDir": "./dist", /* Specify an output folder for all emitted files (your compiled .js files will go here). */
+    "strict": true, /* Enable all strict type-checking options. This is what caused your 'unknown' error earlier! */
+    "esModuleInterop": true, /* Emit additional JavaScript to ease support for importing CommonJS modules in ES modules. */
+    "skipLibCheck": true /* Skip type checking all .d.ts files. This makes compilation faster by ignoring errors in node_modules. */
+  },
+  "include": ["src", "src/types", "src/routes", "src/models", "src/db", "src/controllers", "src/Config", "src/app.ts"] /* Specifies the files or folders to include in the compilation. Only code in 'src' will be compiled. */
+}
